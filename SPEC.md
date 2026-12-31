@@ -128,3 +128,8 @@ Recommended mode per deployment profile:
   maintenance start, maintenance end
 - Webhook payload format must match the Uptime Kuma outgoing schema exactly for
   migration compatibility (see IDEA.md compatibility requirements)
+
+## App reset
+
+app_reset: true
+set_by: specification
